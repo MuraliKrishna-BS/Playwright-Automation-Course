@@ -2,11 +2,8 @@
   "name": "playwriteautomation",
   "version": "1.0.0",
   "main": "index.js",
-
   "scripts": {
-"WebAutomation": "npx playwright test --grep @Web"
-
-
+    "WebAutomation": "npx playwright test --grep @Web"
   },
   "keywords": [],
   "author": "",

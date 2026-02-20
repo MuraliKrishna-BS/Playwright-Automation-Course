@@ -28,7 +28,7 @@ test('E-Commerce ETE 1', async ({page})=>
     const OrdersTable=page.locator(".table-bordered tr th[scope='row']");
    // start of API order creation
     await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
-   await page.pause();
+  // await page.pause();
     await Orderbtn.click();
     await page.waitForLoadState('networkidle');
     console.log("Order Nos:"+await OrdersTable.allTextContents());

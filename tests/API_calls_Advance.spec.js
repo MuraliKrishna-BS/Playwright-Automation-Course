@@ -17,7 +17,7 @@ test('API Calls Advance', async ({page})=>
 
     await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
 
-    await page.pause();
+   // await page.pause();
     //Login Page
     const Email = page.locator("#userEmail");
     const Password = page.locator("#userPassword");

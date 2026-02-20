@@ -1,0 +1,3 @@
+Alert message is: I am a JS Alert
+Alert message is: I am a JS Confirm
+Alert message is: I am a JS prompt

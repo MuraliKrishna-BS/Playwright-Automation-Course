@@ -1,0 +1,507 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - text:  
+        - generic [ref=e6]:
+          - link "Raleigh-Durham International Airport":
+            - /url: https://www.rdu.com
+            - img "Raleigh-Durham International Airport" [ref=e7] [cursor=pointer]
+          - heading "Raleigh-Durham International Airport" [level=1] [ref=e8]
+        - group [ref=e11]:
+          - textbox "Search RDU..." [ref=e13]
+          - generic [ref=e14]: 
+      - navigation [ref=e15]:
+        - generic [ref=e16]:
+          - list:
+            - listitem [ref=e17]:
+              - text: 
+              - link "Airlines" [ref=e18] [cursor=pointer]:
+                - /url: https://www.rdu.com/airline-information/
+            - listitem [ref=e19]:
+              - text: 
+              - link "Maps" [ref=e20] [cursor=pointer]:
+                - /url: https://www.rdu.com/maps-and-directions/
+            - listitem [ref=e21]:
+              - text: 
+              - link "Parking" [ref=e22] [cursor=pointer]:
+                - /url: https://www.rdu.com/parking/
+            - listitem [ref=e23]:
+              - text: 
+              - link "Shop & Dine" [ref=e24] [cursor=pointer]:
+                - /url: https://www.rdu.com/shops-and-restaurants/
+            - listitem [ref=e25]:
+              - text: 
+              - link "Transportation" [ref=e26] [cursor=pointer]:
+                - /url: https://www.rdu.com/ground-transportation/
+            - listitem [ref=e27]:
+              - text: 
+              - link "Travel Info" [ref=e28] [cursor=pointer]:
+                - /url: https://www.rdu.com/travel-info/
+              - text:  
+            - listitem [ref=e29]:
+              - text: 
+              - link "Airport Authority" [ref=e30] [cursor=pointer]:
+                - /url: https://www.rdu.com/airport-authority/
+            - listitem [ref=e31]:
+              - link "Transform RDU" [ref=e32] [cursor=pointer]:
+                - /url: https://www.rdu.com/transform/
+            - listitem [ref=e33]:
+              - link "Contact Us" [ref=e34] [cursor=pointer]:
+                - /url: https://www.rdu.com/contact-us/
+    - generic [ref=e35]:
+      - navigation [ref=e36]:
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - link "Wait Times" [ref=e40] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/wait-times/
+          - listitem [ref=e41]:
+            - link "Customer Service" [ref=e42] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/customer-service/
+          - listitem [ref=e43]:
+            - link "Area Info" [ref=e44] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/area-information/
+          - listitem [ref=e45]:
+            - link "Travel Tips" [ref=e46] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/travel-tips/
+          - listitem [ref=e47]:
+            - link "Traveling with Disabilities" [ref=e48] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/traveling-with-disabilities/
+          - listitem [ref=e49]:
+            - link "Passenger Services" [ref=e50] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/passenger-services/
+          - listitem [ref=e51]:
+            - link "FAQs" [ref=e52] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/frequently-asked-questions/
+          - listitem [ref=e53]:
+            - link "Intl. Travel Tips" [ref=e54] [cursor=pointer]:
+              - /url: https://www.rdu.com/travel-info/international/
+      - main [ref=e55]:
+        - article [ref=e56]:
+          - generic [ref=e57]:
+            - heading "RDU Customer Service" [level=2] [ref=e58]
+            - paragraph [ref=e59]: Raleigh-Durham International Airport strives to deliver a world-class airport experience.
+            - paragraph [ref=e60]: We take great pride in making sure you have an outstanding visit to RDU. These services will elevate your time at RDU.
+            - list [ref=e61]:
+              - listitem [ref=e62]:
+                - text: 
+                - link "Guest Experience" [ref=e63] [cursor=pointer]:
+                  - /url: http://www.rdu.com/travel-info/customer-service/guest-services/
+              - listitem [ref=e64]:
+                - text: 
+                - link "Skycaps" [ref=e65] [cursor=pointer]:
+                  - /url: "#skycap"
+              - listitem [ref=e66]:
+                - text: 
+                - link "Bag Carts" [ref=e67] [cursor=pointer]:
+                  - /url: "#bagcarts"
+              - listitem [ref=e68]:
+                - text: 
+                - link "Wheelchairs" [ref=e69] [cursor=pointer]:
+                  - /url: "#wheelchairs"
+              - listitem [ref=e70]:
+                - text: 
+                - link "Wi-Fi" [ref=e71] [cursor=pointer]:
+                  - /url: http://www.rdu.com/free-wi-fi/
+              - listitem [ref=e72]:
+                - text: 
+                - link "Lost and Found" [ref=e73] [cursor=pointer]:
+                  - /url: http://www.rdu.com/airport-authority/public-safety/lost-and-found/
+              - listitem [ref=e74]:
+                - text: 
+                - link "Designated Smoking Areas" [ref=e75] [cursor=pointer]:
+                  - /url: "#smokefree"
+              - listitem [ref=e76]:
+                - text: 
+                - link "Special Event Desks" [ref=e77] [cursor=pointer]:
+                  - /url: http://www.rdu.com/travel-info/customer-service/special-events-desks/
+            - paragraph [ref=e78]:
+              - emphasis [ref=e79]:
+                - link "Tell us about your experience at RDU" [ref=e80] [cursor=pointer]:
+                  - /url: https://www.rdu.com/contact-us/
+            - paragraph [ref=e81]:
+              - strong [ref=e82]: Skycaps
+              - text: "Three airlines at RDU have skycaps who can check you in curbside and check your bags before you step foot inside the terminal. These are:"
+            - list [ref=e83]:
+              - listitem [ref=e84]:
+                - text: 
+                - link "American Airlines" [ref=e85] [cursor=pointer]:
+                  - /url: http://www.aa.com/
+              - listitem [ref=e86]:
+                - text: 
+                - link "Delta Air Lines" [ref=e87] [cursor=pointer]:
+                  - /url: http://www.delta.com/
+              - listitem [ref=e88]:
+                - text: 
+                - link "Southwest Airlines" [ref=e89] [cursor=pointer]:
+                  - /url: http://www.southwest.com/
+            - paragraph [ref=e90]:
+              - strong [ref=e91]: Bag Carts
+              - text: SmartCarte bag carts are located in bag claim areas in
+              - link "Terminal 1" [ref=e92] [cursor=pointer]:
+                - /url: http://www.rdu.com/maps-and-directions/inside-rdu/
+              - text: and
+              - link "Terminal 2" [ref=e93] [cursor=pointer]:
+                - /url: http://www.rdu.com/maps-and-directions/inside-rdu/
+              - text: ", along the terminal curbsides and in the parking garage atrium."
+            - paragraph [ref=e94]:
+              - strong [ref=e95]: Wheelchairs
+              - text: "Do you need a wheelchair upon arrival at RDU? There are several ways to obtain a wheelchair at the airport:"
+            - list [ref=e96]:
+              - listitem [ref=e97]: At the time of ticket purchase, please indicate to the airline that you will need wheelchair assistance.
+              - listitem [ref=e98]: If you are flying in, please let your flight attendant know before landing.
+              - listitem [ref=e99]: Ask any skycap on the terminal curbside. They will contact your airline’s representative to bring one to your car.
+              - listitem [ref=e100]:
+                - text: Call ahead to RDU’s
+                - link "Guest Experience team" [ref=e101] [cursor=pointer]:
+                  - /url: http://www.rdu.com/travel-info/customer-service/guest-services/
+                - text: at (919) 840-2123.
+              - listitem [ref=e102]:
+                - text: Visit our
+                - link "information desks" [ref=e103] [cursor=pointer]:
+                  - /url: http://www.rdu.com/travel-info/customer-service/guest-services/
+                - text: ", located in the bag claim area of each terminal."
+            - paragraph [ref=e104]:
+              - strong [ref=e105]: Designated Smoking Areas
+              - text: RDU’s terminals are smoke-free. Designated smoking locations are located and marked with signs outside the terminals. You can locate the designated smoking areas on the
+              - link "Terminal 1" [ref=e106] [cursor=pointer]:
+                - /url: http://www.rdu.com/maps-and-directions/inside-rdu/
+              - text: and
+              - link "Terminal 2" [ref=e107] [cursor=pointer]:
+                - /url: http://www.rdu.com/maps-and-directions/inside-rdu/
+              - text: directories by the
+              - link "Smoking Area" [ref=e108] [cursor=pointer]:
+                - /url: http://www.rdu.com/wp-content/uploads/2014/11/smoking.gif
+                - img "Smoking Area" [ref=e109]
+              - text: symbol.
+            - text: 
+      - complementary [ref=e110]:
+        - paragraph [ref=e112]:
+          - text: Become a
+          - generic [ref=e113]: RDU
+          - generic [ref=e114]: INSIDER
+          - text: to receive news and tips for savvy travellers like you!
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - textbox "* Email" [ref=e120]
+            - textbox "First Name" [ref=e122]
+            - textbox "Last Name" [ref=e124]
+            - generic [ref=e125]:
+              - textbox [ref=e127]
+              - paragraph [ref=e128]:
+                - button "Subscribe" [ref=e129] [cursor=pointer]
+            - paragraph
+          - textbox [ref=e131]
+          - paragraph
+    - contentinfo [ref=e132]:
+      - generic [ref=e133]:
+        - generic [ref=e134]:
+          - img "RDU" [ref=e135]
+          - heading "Raleigh-Durham International Airport" [level=4] [ref=e136]
+        - generic [ref=e138]:
+          - heading "Contact Us" [level=4] [ref=e139]
+          - paragraph [ref=e140]:
+            - text: (919) 840-2123
+            - link "Contact Us Page" [ref=e142] [cursor=pointer]:
+              - /url: /contact-us/
+          - paragraph [ref=e143]
+        - generic [ref=e145]:
+          - link "Facebook " [ref=e146] [cursor=pointer]:
+            - /url: http://www.facebook.com/rduairport
+            - paragraph [ref=e147]: Facebook
+            - generic [ref=e148]: 
+          - link "Twitter " [ref=e149] [cursor=pointer]:
+            - /url: http://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=RDUairport
+            - paragraph [ref=e150]: Twitter
+            - generic [ref=e151]: 
+          - link "Instagram " [ref=e152] [cursor=pointer]:
+            - /url: http://instagram.com/flyrdu
+            - paragraph [ref=e153]: Instagram
+            - generic [ref=e154]: 
+          - link "YouTube " [ref=e155] [cursor=pointer]:
+            - /url: http://www.youtube.com/user/RDUAirport?sub_confirmation=1
+            - paragraph [ref=e156]: YouTube
+            - generic [ref=e157]: 
+          - link "LinkedIn " [ref=e158] [cursor=pointer]:
+            - /url: http://www.linkedin.com/company/raleigh-durham-airport-authority
+            - paragraph [ref=e159]: LinkedIn
+            - generic [ref=e160]: 
+        - generic [ref=e161]:
+          - generic [ref=e163]:
+            - combobox "Language Translate Widget" [ref=e165]:
+              - option "Select Language" [selected]
+              - option "Abkhaz"
+              - option "Acehnese"
+              - option "Acholi"
+              - option "Afar"
+              - option "Afrikaans"
+              - option "Albanian"
+              - option "Alur"
+              - option "Amharic"
+              - option "Arabic"
+              - option "Armenian"
+              - option "Assamese"
+              - option "Avar"
+              - option "Awadhi"
+              - option "Aymara"
+              - option "Azerbaijani"
+              - option "Balinese"
+              - option "Baluchi"
+              - option "Bambara"
+              - option "Baoulé"
+              - option "Bashkir"
+              - option "Basque"
+              - option "Batak Karo"
+              - option "Batak Simalungun"
+              - option "Batak Toba"
+              - option "Belarusian"
+              - option "Bemba"
+              - option "Bengali"
+              - option "Betawi"
+              - option "Bhojpuri"
+              - option "Bikol"
+              - option "Bosnian"
+              - option "Breton"
+              - option "Bulgarian"
+              - option "Buryat"
+              - option "Cantonese"
+              - option "Catalan"
+              - option "Cebuano"
+              - option "Chamorro"
+              - option "Chechen"
+              - option "Chichewa"
+              - option "Chinese (Simplified)"
+              - option "Chinese (Traditional)"
+              - option "Chuukese"
+              - option "Chuvash"
+              - option "Corsican"
+              - option "Crimean Tatar (Cyrillic)"
+              - option "Crimean Tatar (Latin)"
+              - option "Croatian"
+              - option "Czech"
+              - option "Danish"
+              - option "Dari"
+              - option "Dhivehi"
+              - option "Dinka"
+              - option "Dogri"
+              - option "Dombe"
+              - option "Dutch"
+              - option "Dyula"
+              - option "Dzongkha"
+              - option "Esperanto"
+              - option "Estonian"
+              - option "Ewe"
+              - option "Faroese"
+              - option "Fijian"
+              - option "Filipino"
+              - option "Finnish"
+              - option "Fon"
+              - option "French"
+              - option "French (Canada)"
+              - option "Frisian"
+              - option "Friulian"
+              - option "Fulani"
+              - option "Ga"
+              - option "Galician"
+              - option "Georgian"
+              - option "German"
+              - option "Greek"
+              - option "Guarani"
+              - option "Gujarati"
+              - option "Haitian Creole"
+              - option "Hakha Chin"
+              - option "Hausa"
+              - option "Hawaiian"
+              - option "Hebrew"
+              - option "Hiligaynon"
+              - option "Hindi"
+              - option "Hmong"
+              - option "Hungarian"
+              - option "Hunsrik"
+              - option "Iban"
+              - option "Icelandic"
+              - option "Igbo"
+              - option "Ilocano"
+              - option "Indonesian"
+              - option "Inuktut (Latin)"
+              - option "Inuktut (Syllabics)"
+              - option "Irish Gaelic"
+              - option "Italian"
+              - option "Jamaican Patois"
+              - option "Japanese"
+              - option "Javanese"
+              - option "Jingpo"
+              - option "Kalaallisut"
+              - option "Kannada"
+              - option "Kanuri"
+              - option "Kapampangan"
+              - option "Kazakh"
+              - option "Khasi"
+              - option "Khmer"
+              - option "Kiga"
+              - option "Kikongo"
+              - option "Kinyarwanda"
+              - option "Kituba"
+              - option "Kokborok"
+              - option "Komi"
+              - option "Konkani"
+              - option "Korean"
+              - option "Krio"
+              - option "Kurdish (Kurmanji)"
+              - option "Kurdish (Sorani)"
+              - option "Kyrgyz"
+              - option "Lao"
+              - option "Latgalian"
+              - option "Latin"
+              - option "Latvian"
+              - option "Ligurian"
+              - option "Limburgish"
+              - option "Lingala"
+              - option "Lithuanian"
+              - option "Lombard"
+              - option "Luganda"
+              - option "Luo"
+              - option "Luxembourgish"
+              - option "Macedonian"
+              - option "Madurese"
+              - option "Maithili"
+              - option "Makassar"
+              - option "Malagasy"
+              - option "Malay"
+              - option "Malay (Jawi)"
+              - option "Malayalam"
+              - option "Maltese"
+              - option "Mam"
+              - option "Manx"
+              - option "Maori"
+              - option "Marathi"
+              - option "Marshallese"
+              - option "Marwadi"
+              - option "Mauritian Creole"
+              - option "Meadow Mari"
+              - option "Meiteilon (Manipuri)"
+              - option "Minang"
+              - option "Mizo"
+              - option "Mongolian"
+              - option "Myanmar (Burmese)"
+              - option "N'Ko"
+              - option "Nahuatl (Eastern Huasteca)"
+              - option "Ndau"
+              - option "Ndebele (South)"
+              - option "Nepal Bhasa (Newari)"
+              - option "Nepali"
+              - option "Norwegian"
+              - option "Nuer"
+              - option "Occitan"
+              - option "Odia (Oriya)"
+              - option "Oromo"
+              - option "Ossetian"
+              - option "Pangasinan"
+              - option "Papiamento"
+              - option "Pashto"
+              - option "Persian"
+              - option "Polish"
+              - option "Portuguese (Brazil)"
+              - option "Portuguese (Portugal)"
+              - option "Punjabi (Gurmukhi)"
+              - option "Punjabi (Shahmukhi)"
+              - option "Quechua"
+              - option "Qʼeqchiʼ"
+              - option "Romani"
+              - option "Romanian"
+              - option "Rundi"
+              - option "Russian"
+              - option "Sami (North)"
+              - option "Samoan"
+              - option "Sango"
+              - option "Sanskrit"
+              - option "Santali (Latin)"
+              - option "Santali (Ol Chiki)"
+              - option "Scots Gaelic"
+              - option "Sepedi"
+              - option "Serbian"
+              - option "Sesotho"
+              - option "Seychellois Creole"
+              - option "Shan"
+              - option "Shona"
+              - option "Sicilian"
+              - option "Silesian"
+              - option "Sindhi"
+              - option "Sinhala"
+              - option "Slovak"
+              - option "Slovenian"
+              - option "Somali"
+              - option "Spanish"
+              - option "Sundanese"
+              - option "Susu"
+              - option "Swahili"
+              - option "Swati"
+              - option "Swedish"
+              - option "Tahitian"
+              - option "Tajik"
+              - option "Tamazight"
+              - option "Tamazight (Tifinagh)"
+              - option "Tamil"
+              - option "Tatar"
+              - option "Telugu"
+              - option "Tetum"
+              - option "Thai"
+              - option "Tibetan"
+              - option "Tigrinya"
+              - option "Tiv"
+              - option "Tok Pisin"
+              - option "Tongan"
+              - option "Tshiluba"
+              - option "Tsonga"
+              - option "Tswana"
+              - option "Tulu"
+              - option "Tumbuka"
+              - option "Turkish"
+              - option "Turkmen"
+              - option "Tuvan"
+              - option "Twi"
+              - option "Udmurt"
+              - option "Ukrainian"
+              - option "Urdu"
+              - option "Uyghur"
+              - option "Uzbek"
+              - option "Venda"
+              - option "Venetian"
+              - option "Vietnamese"
+              - option "Waray"
+              - option "Welsh"
+              - option "Wolof"
+              - option "Xhosa"
+              - option "Yakut"
+              - option "Yiddish"
+              - option "Yoruba"
+              - option "Yucatec Maya"
+              - option "Zapotec"
+              - option "Zulu"
+            - text: Powered by
+            - link "Google TranslateTranslate" [ref=e167] [cursor=pointer]:
+              - /url: https://translate.google.com
+              - img "Google Translate" [ref=e168]
+              - text: Translate
+          - generic [ref=e169]:
+            - paragraph [ref=e170]: © 2026 RDUAA
+            - paragraph [ref=e171]: All Rights Reserved
+          - navigation [ref=e172]:
+            - generic [ref=e173]:
+              - list:
+                - listitem [ref=e174]:
+                  - link "Careers" [ref=e175] [cursor=pointer]:
+                    - /url: https://www.rdu.com/careers/
+                - listitem [ref=e176]:
+                  - link "Privacy" [ref=e177] [cursor=pointer]:
+                    - /url: https://www.rdu.com/privacy/
+                - listitem [ref=e178]:
+                  - link "Legal" [ref=e179] [cursor=pointer]:
+                    - /url: https://www.rdu.com/legal/
+  - img [ref=e182]
+```

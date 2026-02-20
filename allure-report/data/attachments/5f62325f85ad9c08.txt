@@ -1,0 +1,10 @@
+A ADIDAS ORIGINAL
+B ADIDAS ORIGINAL
+[ 'ADIDAS ORIGINAL' ]
+Product is :ADIDAS ORIGINAL
+Country Options are : British Indian Ocean Territory, India
+ British Indian Ocean Territory
+ India
+Order Number is :6996edeb1fe6115f6a94c1d0
+Inside For loop6996edeb1fe6115f6a94c1d0
+Order No matched in Orders Table:6996edeb1fe6115f6a94c1d0

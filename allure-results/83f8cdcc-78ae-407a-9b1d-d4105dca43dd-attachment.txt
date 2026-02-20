@@ -1,0 +1,54 @@
+Request: https://rahulshettyacademy.com/client/
+Response: https://rahulshettyacademy.com/client/  200
+Request: https://rahulshettyacademy.com/client/runtime.af7b799ce608f22bb74d.js
+Request: https://rahulshettyacademy.com/client/polyfills.bd0c6ffd915d0ed70d31.js
+Request: https://rahulshettyacademy.com/client/scripts.f335373444f21b6a8037.js
+Request: https://rahulshettyacademy.com/client/main.25eeaae020bf5903286a.js
+Request: https://rahulshettyacademy.com/client/styles.61bb682a09597970d7b9.css
+Response: https://rahulshettyacademy.com/client/runtime.af7b799ce608f22bb74d.js  200
+Response: https://rahulshettyacademy.com/client/polyfills.bd0c6ffd915d0ed70d31.js  200
+Response: https://rahulshettyacademy.com/client/scripts.f335373444f21b6a8037.js  200
+Response: https://rahulshettyacademy.com/client/main.25eeaae020bf5903286a.js  200
+Request: https://rahulshettyacademy.com/client/54.412007cdfdb36f2acb47.js
+Request: https://rahulshettyacademy.com/client/193.4defcfa26ed86ec27d88.js
+Response: https://rahulshettyacademy.com/client/styles.61bb682a09597970d7b9.css  200
+Response: https://rahulshettyacademy.com/client/54.412007cdfdb36f2acb47.js  200
+Response: https://rahulshettyacademy.com/client/193.4defcfa26ed86ec27d88.js  200
+Request: https://i.ibb.co/q7PTcrL/bg.webp
+Request: https://rahulshettyacademy.com/client/fontawesome-webfont.20fd1704ea223900efa9.woff2?v=4.7.0
+Response: https://rahulshettyacademy.com/client/fontawesome-webfont.20fd1704ea223900efa9.woff2?v=4.7.0  200
+Response: https://i.ibb.co/q7PTcrL/bg.webp  200
+Request: https://rahulshettyacademy.com/api/ecom/auth/login
+Response: https://rahulshettyacademy.com/api/ecom/auth/login  200
+Request: https://rahulshettyacademy.com/client/135.a7d75e5a7fd01b01011b.js
+Response: https://rahulshettyacademy.com/client/135.a7d75e5a7fd01b01011b.js  200
+Request: https://rahulshettyacademy.com/api/ecom/product/get-all-products
+Request: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3
+Request: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3
+Response: https://rahulshettyacademy.com/api/ecom/product/get-all-products  200
+Request: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3
+Request: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3
+Request: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959265156.jpg
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959232316.jpeg
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959158182.jpg
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714234939737.png
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714235137405.png
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714235758360.png
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714488878312.png
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714490069500.png
+Request: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1715582587485.png
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959265156.jpg  200
+Response: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3  200
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959232316.jpeg  200
+Response: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3  200
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714235137405.png  404
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959158182.jpg  200
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714235758360.png  404
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714234939737.png  404
+Response: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3  200
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714488878312.png  404
+Response: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3  200
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1714490069500.png  404
+Response: https://rahulshettyacademy.com/api/ecom/uploads/productImage_1715582587485.png  404
+Response: https://rahulshettyacademy.com/api/ecom/user/get-cart-count/66290e54a86f8f74dccd2df3  200

@@ -1,0 +1,5 @@
+Logindetails in gettoken metnod {
+  userEmail: 'murali@rahulshettyacademy.com',
+  userPassword: 'mURALI@rAHUL1'
+}
+Token value in token method eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjI5MGU1NGE4NmY4Zjc0ZGNjZDJkZjMiLCJ1c2VyRW1haWwiOiJtdXJhbGlAcmFodWxzaGV0dHlhY2FkZW15LmNvbSIsInVzZXJNb2JpbGUiOjk4NzY1NDMyMTAsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NzE0OTg5MTIsImV4cCI6MTgwMzA1NjUxMn0.iduBusykzDew9n3MbfCdhiAH39lsDG7sinhN_TUh0-A

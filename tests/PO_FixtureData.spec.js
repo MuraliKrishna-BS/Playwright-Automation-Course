@@ -2,7 +2,7 @@ import{test,expect} from '@playwright/test';
 import { customtest } from '../Utils/test-base';
 const POManager=require("./PageObjects/POManager");
 
-customtest("@Web1 End to End Test", async ({ page, datafixture}) =>
+customtest("@ETE End to End Test", async ({ page, datafixture}) =>
         {
     const poManager=new POManager(page);
     const loginPage = poManager.getLoginPage();

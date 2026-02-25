@@ -46,7 +46,7 @@ test("@Web Handle Frames", async({page})=>
 {
 
     await page.goto("https://rahulshettyacademy.com/AutomationPractice/");
-    await page.pause();
+   // await page.pause();
     let frames=page.frameLocator("#courses-iframe");
     await frames.locator("text=All Access plan").nth(0).click();
     

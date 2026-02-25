@@ -1,0 +1,10 @@
+A IPHONE 13 PRO
+B IPHONE 13 PRO
+[ 'IPHONE 13 PRO' ]
+Product is :iphone 13 pro
+Country Options are : British Indian Ocean Territory, India
+ British Indian Ocean Territory
+ India
+Order Number is :699ed989b29b83fc4af16f7b
+Inside For loop699ed989b29b83fc4af16f7b
+Order No matched in Orders Table:699ed989b29b83fc4af16f7b
